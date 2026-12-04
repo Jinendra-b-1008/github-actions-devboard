@@ -2,8 +2,8 @@ name: Docker CI tasks
 on: 
   push:
     branches: [master]
-    paths: "frontend/."
-
+    paths: ['frontend/**']
+ 
 jobs:
   docker-cofiguration:
     runs-on: ubuntu-latest
