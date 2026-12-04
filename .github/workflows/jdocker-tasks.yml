@@ -22,6 +22,12 @@ jobs:
       - name: Install Dependenies
         run: npm ci
 
+      - name: Install Linter
+        run: npm install eslint --save-dev
+
+      - name: Setup ESlint
+        run: npm init @eslint/config@latest
+
       - name: Run linter
         run: npm run lint
         
