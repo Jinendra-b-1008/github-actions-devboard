@@ -14,7 +14,7 @@ jobs:
         working-directory: ./frontend
     steps:
       - name: Checkout code
-        uses: actions/checkout@v7
+        uses: actions/checkout@v4
 
       - name: Setup NodeJS
         uses: actions/setup-node@v4
@@ -23,14 +23,8 @@ jobs:
           cache: 'npm'
           cache-dependency-path: ./frontend/package-lock.json
 
-      - name: Install Dependenies
+      - name: Install Dependencies
         run: npm ci --legacy-peer-deps
-
-      - name: Install Linter
-        run: npm install eslint --save-dev
-
-      - name: Setup ESlint
-        run: npm init @eslint/config@latest
 
       - name: Run linter
         run: npm run lint
