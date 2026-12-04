@@ -1,4 +1,4 @@
-name: Docker CI tasks
+name: Docker automation tasks
 on:
   push:
     branches: [master]
